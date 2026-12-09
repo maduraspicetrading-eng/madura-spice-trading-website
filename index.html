@@ -1,172 +1,269 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MADURA SPICE TRADING connects international buyers with Indonesian mature coconut and semi-husked coconut suppliers through specification-based sourcing.">
-  <meta name="keywords" content="Indonesian mature coconut supplier, semi husked coconut Indonesia, coconut sourcing Indonesia, MADURA SPICE TRADING">
+  <meta name="theme-color" content="#123f32">
+  <meta name="description" content="MADURA SPICE TRADING is an Indonesia-based sourcing partner connecting international buyers with local suppliers of mature coconut and semi-husked coconut.">
+  <meta name="keywords" content="mature coconut Indonesia, semi-husked coconut Indonesia, Indonesian coconut sourcing, coconut supplier Indonesia">
   <meta name="author" content="MADURA SPICE TRADING">
-  <meta property="og:title" content="MADURA SPICE TRADING | Indonesian Coconut Sourcing">
-  <meta property="og:description" content="Connecting international buyers with Indonesian coconut suppliers.">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="MADURA SPICE TRADING | Indonesian Coconut Sourcing">
+  <meta property="og:description" content="Connecting international buyers with Indonesian suppliers through specification-based sourcing.">
   <title>MADURA SPICE TRADING | Indonesian Coconut Sourcing</title>
   <style>
-    :root{--green:#174b3b;--green2:#24634d;--gold:#d8aa58;--ink:#1c2924;--muted:#66736d;--paper:#f7f8f4;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:var(--white)}
-    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid #e8ece8;z-index:10}
-    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:.08em;color:var(--green);font-size:15px}.brand small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);font-weight:600}
-    nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:700}nav a{text-decoration:none;color:#415149}nav a:hover{color:var(--green2)}
-    .hero{background:linear-gradient(110deg,rgba(13,48,37,.94),rgba(20,70,52,.84)),url('https://images.unsplash.com/photo-1550828484-1e1d9a3e6e4d?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;padding:112px 0 105px}
-    .eyebrow{color:#f0cf91;text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:800}
-    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;max-width:760px;margin:18px 0}
-    .hero p{max-width:650px;color:#e5eee9;font-size:18px;margin:0 0 30px}
-    .btn{display:inline-block;background:var(--gold);color:#1c2d25;text-decoration:none;font-weight:800;padding:13px 21px;border-radius:4px}
-    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.6);color:white;margin-left:10px}
-    section{padding:78px 0}.soft{background:var(--paper)}.section-tag{color:var(--green2);font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}
-    h2{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:12px 0 16px;color:var(--green)}
+    :root{--forest:#123f32;--forest2:#1c5945;--leaf:#2e7659;--gold:#d9ad63;--ink:#1d2b25;--muted:#65736c;--cream:#f6f7f2;--line:#e4e9e3;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:var(--white)}
+    a{color:inherit}
+    .wrap{width:min(1120px,92%);margin:auto}
+    .topbar{background:var(--forest);color:#e5eee8;font-size:12px;padding:8px 0}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{text-decoration:none;font-weight:800;letter-spacing:.11em;color:var(--forest);font-size:15px;line-height:1.25}
+    .brand small{display:block;font-size:10px;letter-spacing:.25em;color:var(--muted);font-weight:700;margin-top:5px}
+    nav{display:flex;gap:24px;align-items:center;font-size:13px;font-weight:700}
+    nav a{text-decoration:none;color:#40534a}
+    nav a:hover{color:var(--leaf)}
+    .nav-cta{padding:10px 15px;border-radius:4px;background:var(--forest);color:#fff}
+    .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(100deg,rgba(9,42,32,.96),rgba(17,68,49,.82)),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/The_fruit_of_coconut.jpg/1280px-The_fruit_of_coconut.jpg') center 48%/cover no-repeat;padding:116px 0 108px}
+    .hero:after{content:"";position:absolute;z-index:-1;right:-100px;bottom:-220px;width:540px;height:540px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+    .eyebrow,.section-tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+    .eyebrow{color:#efd29b}
+    h1{font-size:clamp(38px,6vw,68px);line-height:1.07;letter-spacing:-.035em;max-width:780px;margin:18px 0}
+    .hero p{max-width:650px;color:#e0ebe5;font-size:18px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:800;font-size:13px;border:1px solid transparent}
+    .btn.gold{background:var(--gold);color:#172b22}
+    .btn.outline{border-color:rgba(255,255,255,.65);color:#fff}
+    .btn.dark{background:var(--forest);color:#fff}
+    .btn.light{background:#fff;color:var(--forest);border-color:var(--line)}
+    section{padding:82px 0}
+    .soft{background:var(--cream)}
+    .section-tag{color:var(--leaf)}
+    h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-.025em;color:var(--forest);margin:12px 0 16px}
     .lead{max-width:760px;color:var(--muted);font-size:17px}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:34px}
-    .product{border:1px solid #e4e9e4;border-radius:8px;overflow:hidden;background:white}
-    .product img{width:100%;height:230px;object-fit:cover;display:block}
-    .product div{padding:22px}.product h3{margin:0 0 8px;color:var(--green);font-size:21px}.product p{margin:0;color:var(--muted)}
-    .three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
-    .tile{background:white;border:1px solid #e5eae5;border-radius:8px;padding:24px}.tile .num{color:var(--gold);font-size:24px;font-weight:800}.tile h3{color:var(--green);margin:8px 0}
-    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-    .about img{width:100%;height:360px;object-fit:cover;border-radius:8px}
-    ul.clean{padding-left:20px;color:var(--muted)}ul.clean li{margin:8px 0}
-    .contact{background:var(--green);color:white}.contact h2{color:white}.contact .lead{color:#d7e5dd}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;margin-top:30px}
-    .contact-card{background:rgba(255,255,255,.08);padding:25px;border:1px solid rgba(255,255,255,.15);border-radius:8px}
-    .contact-card a{color:#f0cf91;text-decoration:none;overflow-wrap:anywhere}
-    form{display:grid;gap:12px}input,textarea,select{width:100%;padding:13px;border:1px solid #d8e0da;border-radius:4px;font:inherit}textarea{min-height:110px;resize:vertical}button{border:0;cursor:pointer;font:inherit}
-    footer{background:#103529;color:#c8d8cf;padding:24px 0;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:760px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}nav{gap:13px;flex-wrap:wrap}.hero{padding:80px 0}.grid,.three,.about,.contact-grid{grid-template-columns:1fr}.btn.secondary{margin:12px 0 0}.about img{height:260px}}
+    .about{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center}
+    .about-photo{width:100%;height:370px;object-fit:cover;border-radius:8px;box-shadow:0 18px 45px rgba(17,52,38,.12)}
+    .note{border-left:3px solid var(--gold);padding:12px 16px;background:#fbfaf5;color:#59685f;font-size:14px;margin-top:22px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px}
+    .product{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 8px 28px rgba(22,55,40,.045)}
+    .product img{width:100%;height:270px;object-fit:cover;display:block;background:#e9eee8}
+    .product-copy{padding:23px 24px 26px}
+    .product h3{margin:0 0 8px;color:var(--forest);font-size:22px}
+    .product p{margin:0;color:var(--muted);font-size:14px}
+    .product .caption{display:block;margin-top:13px;color:#849087;font-size:11px}
+    .three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+    .tile{background:#fff;border:1px solid var(--line);border-radius:7px;padding:25px}
+    .tile .num{color:var(--gold);font-size:25px;font-weight:800}
+    .tile h3{color:var(--forest);margin:7px 0;font-size:18px}
+    .tile p{margin:0;color:var(--muted);font-size:14px}
+    .why{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+    ul.clean{padding-left:20px;color:var(--muted)}
+    ul.clean li{margin:10px 0}
+    .quote-panel{background:#fff;border:1px solid var(--line);padding:28px;border-radius:8px}
+    .quote-panel h3{color:var(--forest);margin:0 0 10px;font-size:22px}
+    .quote-panel p{color:var(--muted);margin:0 0 18px}
+    .contact{background:var(--forest);color:#fff}
+    .contact h2{color:#fff}
+    .contact .lead{color:#d6e4dc}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:34px;align-items:start}
+    .contact-card{background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:26px}
+    .contact-card p{margin:0 0 20px;color:#e2ece6}
+    .contact-card p:last-child{margin-bottom:0}
+    .contact-card a{color:#f0d39e;text-decoration:none;overflow-wrap:anywhere}
+    .contact-card strong{color:#fff}
+    form{display:grid;gap:12px}
+    input,textarea,select{width:100%;padding:13px 14px;border:1px solid #d8e1da;border-radius:4px;font:inherit;font-size:14px;color:var(--ink);background:#fff}
+    textarea{min-height:125px;resize:vertical}
+    button{border:0;cursor:pointer;font:inherit}
+    .form-note{font-size:11px;color:#d7e5dd;line-height:1.5}
+    footer{background:#0b3026;color:#c8d8cf;padding:25px 0;font-size:12px}
+    footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .credits{width:100%;color:#a9beb2;font-size:10px;line-height:1.6;padding-top:12px;border-top:1px solid rgba(255,255,255,.12)}
+    @media(max-width:760px){
+      .topbar .wrap{justify-content:center;text-align:center}
+      .nav{padding:14px 0;align-items:flex-start;flex-direction:column;gap:13px}
+      nav{gap:14px;flex-wrap:wrap;font-size:12px}
+      .nav-cta{padding:7px 10px}
+      .hero{padding:82px 0 76px;background-position:58% center}
+      .hero p{font-size:16px}
+      section{padding:62px 0}
+      .about,.why,.contact-grid,.grid,.three{grid-template-columns:1fr}
+      .about{gap:28px}
+      .about-photo{height:260px}
+      .product img{height:235px}
+      .three{gap:14px}
+      .contact-grid{gap:16px}
+    }
   </style>
 </head>
 <body>
-<header><div class="wrap nav">
-  <div class="brand">MADURA SPICE TRADING<small>INDONESIA</small></div>
-  <nav><a href="#about">About</a><a href="#products">Products</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></nav>
-</div></header>
-
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Indonesian Agricultural Sourcing</div>
-      <h1>Connecting International Buyers with Indonesian Suppliers</h1>
-      <p>We help international buyers explore Indonesian mature coconut sourcing through local supplier coordination and specification-based enquiries.</p>
-      <a class="btn" href="#contact">Discuss Your Requirements</a>
-      <a class="btn secondary" href="#products">Explore Products</a>
+  <div class="topbar"><div class="wrap"><span>INDONESIA-BASED SOURCING & TRADING</span><span>maduraspicetrading@gmail.com</span></div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">MADURA SPICE TRADING<small>INDONESIA</small></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#products">Products</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Request a Quote</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section id="about">
-    <div class="wrap about">
-      <div>
-        <div class="section-tag">About us</div>
-        <h2>Your sourcing partner in Indonesia</h2>
-        <p class="lead">MADURA SPICE TRADING is an Indonesia-based sourcing and trading partner. We connect international buyers with local suppliers and collectors, coordinating enquiries according to product specifications, quantity, packaging and destination requirements.</p>
-        <p class="lead">We operate as a sourcing partner rather than a manufacturer. Product availability, specifications, supply capacity and commercial terms are checked with relevant suppliers before an offer is confirmed.</p>
-      </div>
-      <img src="https://images.unsplash.com/photo-1580984969071-a8da5656c2fb?auto=format&fit=crop&w=1100&q=85" alt="Coconuts and tropical agricultural produce">
-    </div>
-  </section>
-
-  <section id="products" class="soft">
-    <div class="wrap">
-      <div class="section-tag">Product focus</div>
-      <h2>Indonesian Coconut Products</h2>
-      <p class="lead">Our current sourcing focus is mature coconut. Tell us your required product condition and destination so we can check suitable local supply options.</p>
-      <div class="grid">
-        <article class="product">
-          <img src="https://images.unsplash.com/photo-1550828484-1e1d9a3e6e4d?auto=format&fit=crop&w=1000&q=85" alt="Mature coconuts">
-          <div><h3>Mature Coconut</h3><p>Whole mature coconut sourcing enquiries. Final size, weight, condition, quantity and availability are subject to supplier confirmation.</p></div>
-        </article>
-        <article class="product">
-          <img src="https://images.unsplash.com/photo-1590005354167-6da97870c757?auto=format&fit=crop&w=1000&q=85" alt="Husked coconuts">
-          <div><h3>Semi-Husked Coconut</h3><p>Sourcing enquiries for semi-husked coconut. Processing capability, specifications, packing and supply capacity must be confirmed for each order.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="approach">
-    <div class="wrap">
-      <div class="section-tag">How we work</div>
-      <h2>A clear, specification-based process</h2>
-      <p class="lead">We aim to make the sourcing process clear and practical for both buyers and local suppliers.</p>
-      <div class="three">
-        <div class="tile"><div class="num">01</div><h3>Understand requirements</h3><p>We collect your product condition, size or weight, quantity, packing and destination details.</p></div>
-        <div class="tile"><div class="num">02</div><h3>Check local supply</h3><p>We coordinate with relevant suppliers and check availability, specifications and realistic capacity.</p></div>
-        <div class="tile"><div class="num">03</div><h3>Confirm the offer</h3><p>We share confirmed product information and discuss pricing and delivery arrangements based on the enquiry.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="soft">
-    <div class="wrap about">
-      <div>
-        <div class="section-tag">Why work with us</div>
-        <h2>Local coordination. Clear communication.</h2>
-        <ul class="clean">
-          <li>Indonesia-based sourcing coordination</li>
-          <li>Enquiries handled according to buyer specifications</li>
-          <li>Communication with local suppliers and collectors</li>
-          <li>Availability and commercial details checked before quotation</li>
-          <li>Open communication throughout the enquiry process</li>
-        </ul>
-      </div>
-      <div>
-        <div class="section-tag">For buyers</div>
-        <h2>Request a quotation</h2>
-        <p class="lead">To help us assess your requirement, please include product type, quantity, preferred condition, destination port and target delivery term.</p>
-        <a class="btn" href="#contact">Send an Enquiry</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <div class="section-tag">Contact</div>
-      <h2>Let's discuss your sourcing requirements</h2>
-      <p class="lead">Contact MADURA SPICE TRADING for Indonesian mature coconut and semi-husked coconut sourcing enquiries.</p>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <p><strong>Email</strong><br><a href="mailto:maduraspicetrading@gmail.com">maduraspicetrading@gmail.com</a></p>
-          <p><strong>WhatsApp</strong><br><a href="https://wa.me/6285190981812" target="_blank" rel="noopener">+62 851-9098-1812</a></p>
-          <p><strong>Location</strong><br>Indonesia</p>
-          <p><strong>Business</strong><br>MADURA SPICE TRADING</p>
-        </div>
-        <div class="contact-card">
-          <form id="enquiry">
-            <input id="name" placeholder="Your name / company" required>
-            <input id="email" type="email" placeholder="Your email address" required>
-            <select id="product" required><option value="">Product of interest</option><option>Mature Coconut</option><option>Semi-Husked Coconut</option><option>Other enquiry</option></select>
-            <textarea id="message" placeholder="Please describe your quantity, specifications and destination." required></textarea>
-            <button class="btn" type="submit">Prepare Email Enquiry</button>
-            <small style="color:#d7e5dd">This opens your email app with the enquiry details. It does not send automatically.</small>
-          </form>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Indonesian Agricultural Sourcing</div>
+        <h1>Connecting International Buyers with Indonesian Suppliers</h1>
+        <p>We help international buyers explore Indonesian mature coconut sourcing through local supplier coordination and specification-based enquiries.</p>
+        <div class="actions">
+          <a class="btn gold" href="#contact">Discuss Your Requirements</a>
+          <a class="btn outline" href="#products">Explore Products</a>
         </div>
       </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <div class="section-tag">About MADURA SPICE TRADING</div>
+          <h2>Your sourcing partner in Indonesia</h2>
+          <p class="lead">MADURA SPICE TRADING is an Indonesia-based sourcing and trading partner. We connect international buyers with local suppliers and collectors, coordinating enquiries according to product specifications, quantity, packaging and destination requirements.</p>
+          <p class="lead">We operate as a sourcing partner rather than a manufacturer. Product availability, specifications, supply capacity and commercial terms are checked with relevant suppliers before an offer is confirmed.</p>
+          <div class="note">We aim to provide clear communication and realistic information at every stage of the sourcing enquiry.</div>
+        </div>
+        <img class="about-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kokosnuss-Coconut.jpg/960px-Kokosnuss-Coconut.jpg" alt="Coconut cut in half showing the white coconut meat" loading="lazy">
+      </div>
+    </section>
+
+    <section id="products" class="soft">
+      <div class="wrap">
+        <div class="section-tag">Current product focus</div>
+        <h2>Indonesian Coconut Products</h2>
+        <p class="lead">Our current sourcing focus is mature coconut. Share your required product condition and destination so we can check suitable local supply options.</p>
+        <div class="grid">
+          <article class="product">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/The_fruit_of_coconut.jpg/1280px-The_fruit_of_coconut.jpg" alt="Mature brown coconuts" loading="lazy">
+            <div class="product-copy">
+              <h3>Mature Coconut</h3>
+              <p>Whole mature coconut sourcing enquiries. Final size, weight, condition, quantity and availability are subject to supplier confirmation.</p>
+              <span class="caption">Illustrative product photograph. Actual appearance may vary by supplier and buyer specification.</span>
+            </div>
+          </article>
+          <article class="product">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Coir_pith_removed_coconut.jpg/960px-Coir_pith_removed_coconut.jpg" alt="Coconut with some outer fibre removed" loading="lazy">
+            <div class="product-copy">
+              <h3>Semi-Husked Coconut</h3>
+              <p>Sourcing enquiries for semi-husked coconut. Processing capability, exact husk condition, specifications, packing and supply capacity must be confirmed for each order.</p>
+              <span class="caption">Illustrative coconut preparation photograph, not a confirmed product sample from our suppliers.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-tag">How we work</div>
+        <h2>A clear, specification-based process</h2>
+        <p class="lead">We aim to make the sourcing process clear and practical for both buyers and local suppliers.</p>
+        <div class="three">
+          <div class="tile"><div class="num">01</div><h3>Understand requirements</h3><p>We collect your product condition, size or weight, quantity, packing and destination details.</p></div>
+          <div class="tile"><div class="num">02</div><h3>Check local supply</h3><p>We coordinate with relevant suppliers and check availability, specifications and realistic capacity.</p></div>
+          <div class="tile"><div class="num">03</div><h3>Confirm the offer</h3><p>We share confirmed product information and discuss pricing and delivery arrangements based on the enquiry.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft">
+      <div class="wrap why">
+        <div>
+          <div class="section-tag">Why work with us</div>
+          <h2>Local coordination. Clear communication.</h2>
+          <ul class="clean">
+            <li>Indonesia-based sourcing coordination</li>
+            <li>Enquiries handled according to buyer specifications</li>
+            <li>Communication with local suppliers and collectors</li>
+            <li>Availability and commercial details checked before quotation</li>
+            <li>Open communication throughout the enquiry process</li>
+          </ul>
+        </div>
+        <div class="quote-panel">
+          <div class="section-tag">For international buyers</div>
+          <h3>Request a quotation</h3>
+          <p>To help us assess your requirement, please include product type, quantity, preferred condition, destination port and target delivery term.</p>
+          <a class="btn dark" href="#contact">Send an Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="section-tag" style="color:#efd29b">Contact</div>
+        <h2>Let's discuss your sourcing requirements</h2>
+        <p class="lead">Contact MADURA SPICE TRADING for Indonesian mature coconut and semi-husked coconut sourcing enquiries.</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <p><strong>Email</strong><br><a href="mailto:maduraspicetrading@gmail.com">maduraspicetrading@gmail.com</a></p>
+            <p><strong>WhatsApp</strong><br><a href="https://wa.me/6285190981812?text=Hello%20MADURA%20SPICE%20TRADING%2C%20I%20would%20like%20to%20enquire%20about%20your%20coconut%20sourcing." target="_blank" rel="noopener">+62 851-9098-1812</a></p>
+            <p><strong>Location</strong><br>Indonesia</p>
+            <p><strong>Business</strong><br>MADURA SPICE TRADING</p>
+          </div>
+          <div class="contact-card">
+            <form id="enquiry">
+              <input id="name" name="name" autocomplete="name" placeholder="Your name / company" required>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+              <select id="product" name="product" required>
+                <option value="">Product of interest</option>
+                <option>Mature Coconut</option>
+                <option>Semi-Husked Coconut</option>
+                <option>Other enquiry</option>
+              </select>
+              <textarea id="message" name="message" placeholder="Please describe your quantity, specifications, packing and destination." required></textarea>
+              <button class="btn gold" type="submit">Prepare Email Enquiry</button>
+              <small class="form-note">This form opens your email application with the enquiry details. It does not send automatically. Please review and send the email from your device.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> MADURA SPICE TRADING · INDONESIA</span>
+      <span>Connecting International Buyers with Indonesian Suppliers</span>
+      <div class="credits">
+        Photo credits: “The fruit of coconut” by Lotadegbemijowa, CC BY-SA 4.0
+        (<a href="https://commons.wikimedia.org/wiki/File:The_fruit_of_coconut.jpg" target="_blank" rel="noopener">source</a>);
+        “Coir pith removed coconut” by Thamizhpparithi Maari, CC BY-SA 3.0
+        (<a href="https://commons.wikimedia.org/wiki/File:Coir_pith_removed_coconut.jpg" target="_blank" rel="noopener">source</a>);
+        “Kokosnuss-Coconut” by Robert Wetzlmayr, public domain
+        (<a href="https://commons.wikimedia.org/wiki/File:Kokosnuss-Coconut.jpg" target="_blank" rel="noopener">source</a>).
+        These are illustrative photographs, not supplier samples.
+      </div>
     </div>
-  </section>
-</main>
-<footer><div class="wrap"><span>© <span id="year"></span> MADURA SPICE TRADING · INDONESIA</span><span>Connecting International Buyers with Indonesian Suppliers</span></div></footer>
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  document.getElementById('enquiry').addEventListener('submit', function(e){
-    e.preventDefault();
-    const subject = encodeURIComponent('Product Sourcing Enquiry - MADURA SPICE TRADING');
-    const body = encodeURIComponent(
-      'Name / Company: ' + document.getElementById('name').value + '\\n' +
-      'Email: ' + document.getElementById('email').value + '\\n' +
-      'Product: ' + document.getElementById('product').value + '\\n\\n' +
-      'Requirements:\\n' + document.getElementById('message').value
-    );
-    window.location.href = 'mailto:maduraspicetrading@gmail.com?subject=' + subject + '&body=' + body;
-  });
-</script>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiry').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const product = document.getElementById('product').value;
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Product Sourcing Enquiry - MADURA SPICE TRADING');
+      const body = encodeURIComponent(
+        'Name / Company: ' + name + '\n' +
+        'Email: ' + email + '\n' +
+        'Product of Interest: ' + product + '\n\n' +
+        'Requirements:\n' + message
+      );
+      window.location.href = 'mailto:maduraspicetrading@gmail.com?subject=' + subject + '&body=' + body;
+    });
+  </script>
 </body>
 </html>
