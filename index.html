@@ -24,8 +24,9 @@
     .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-    .brand{text-decoration:none;font-weight:800;letter-spacing:.11em;color:var(--forest);font-size:15px;line-height:1.25}
-    .brand small{display:block;font-size:10px;letter-spacing:.25em;color:var(--muted);font-weight:700;margin-top:5px}
+    .brand{display:flex;align-items:center;text-decoration:none;flex:0 0 auto}
+    .brand-logo{display:block;width:245px;max-width:42vw;height:auto;object-fit:contain}
+    @media(max-width:760px){.brand-logo{width:220px;max-width:78vw}}
     nav{display:flex;gap:24px;align-items:center;font-size:13px;font-weight:700}
     nav a{text-decoration:none;color:#40534a}
     nav a:hover{color:var(--leaf)}
@@ -108,7 +109,7 @@
   <div class="topbar"><div class="wrap"><span>INDONESIA-BASED SOURCING & TRADING</span><span>maduraspicetrading@gmail.com</span></div></div>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="MADURA SPICE TRADING home"><img src="logo.svg" alt="MADURA SPICE TRADING" style="display:block;width:245px;max-width:72vw;height:auto"></a>
+      <a class="brand" href="#home" aria-label="MADURA SPICE TRADING home"><img class="brand-logo" src="assets/mst-logo-horizontal.webp" alt="MADURA SPICE TRADING" width="420" height="137"></a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a><a href="#products">Products</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a>
         <a class="nav-cta" href="#contact">Request a Quote</a>
