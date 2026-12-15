@@ -1,5 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://maduraspicetrading-eng.github.io/madura-spice-trading-website/</loc>
-  </url>
+  <url><loc>https://maduraspicetrading.com/</loc></url>
+  <url><loc>https://maduraspicetrading.com/black-pepper.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/white-pepper.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/cloves.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/nutmeg-mace.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/cinnamon.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/turmeric.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/ginger.html</loc></url>
+  <url><loc>https://maduraspicetrading.com/galangal.html</loc></url>
 </urlset>
